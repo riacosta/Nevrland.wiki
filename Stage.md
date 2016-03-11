@@ -1,8 +1,8 @@
-Assemble
-Paint
-Sculpt
-Pose (manipulate)
-Tweak
-
-Performed
-Co-Op
+Assemble  
+Paint  
+Sculpt  
+Pose (manipulate)  
+Tweak  
+  
+Performed  
+Co-Op  
