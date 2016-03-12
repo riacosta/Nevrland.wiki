@@ -1,8 +1,8 @@
-Assemble  
+Assemble Objects  
+
 Paint  
 Sculpt  
-Pose (manipulate)  
-Tweak  
+Pose (manipulate)   
   
 Performed  
 Co-Op  
